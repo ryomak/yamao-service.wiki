@@ -7,4 +7,4 @@
 
 ## 学習法
 - [ ] 自己紹介サイトをHTML/CSS/できたらJSで作る
-- [ ] できたサイトをGitHubにあげる
+- [ ] できたサイトをGitHubにあげる(https://www.i3design.jp/in-pocket/3111)
